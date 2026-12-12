@@ -1,0 +1,15 @@
+﻿{
+  "displayName": "TEST6",
+  "description": "sdgsgsdgsrf",
+  "file": "round_test6",
+  "prefab": "round_test6",
+  "skybox": "Default-Skybox",
+  "ambientMode": "0",
+  "ambientLight": "0.212 0.227 0.259 1",
+  "reflectionIntensity": "1",
+  "fog": "false",
+  "fogDensity": "0.01",
+  "fogColor": "0.5 0.5 0.5 1",
+  "keepExistingObjects": "false",
+  "music": "Supernatural Synth.mp3"
+}
