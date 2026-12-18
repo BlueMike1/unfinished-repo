@@ -5,7 +5,7 @@
   "prefab": "round_blue_world",
   "skybox": "New Material",
   "ambientMode": "3",
-  "ambientLight": "0 0.5525832 1 1",
+  "ambientLight": "0.5235849 0.8934073 1 1",
   "reflectionIntensity": "1",
   "fog": "true",
   "fogDensity": "0.0004",
