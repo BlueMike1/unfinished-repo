@@ -1,8 +1,10 @@
-﻿{
+{
   "name": "Gold Anchor",
   "author": "Blue Mike",
   "description": "golden",
   "file": "gold anchor",
   "type": "costume",
   "keepBase": false
+,
+  "group": "modified exisitng skins"
 }

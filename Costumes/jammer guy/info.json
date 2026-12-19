@@ -1,8 +1,10 @@
-﻿{
+{
   "name": "Jammer Punk",
   "author": "Blue Mike",
   "description": "blue variant of cosmos fan",
   "file": "jammer guy",
   "type": "costume",
   "keepBase": false
+,
+  "group": "Custom Skins"
 }
