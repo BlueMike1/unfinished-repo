@@ -1,0 +1,9 @@
+﻿{
+  "name": "Blastin Backpack",
+  "author": "Blue Mike",
+  "description": "second variant of Ballin Backpack",
+  "file": "blastballbackpack",
+  "type": "costume",
+  "group": "Custom Skins",
+  "keepBase": true
+}
