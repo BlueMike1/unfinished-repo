@@ -74,6 +74,13 @@
   "keepBase": false
 ,
   "group": "Custom Skins" },
+{ "path": "Costumes/knockout yeller", "name": "Knockout Yeller",
+  "author": "Blue Mike",
+  "description": "second variant of Stadium Cheerer",
+  "file": "knockout yeller",
+  "type": "costume",
+  "group": "Custom Skins",
+  "keepBase": false },
 { "path": "Costumes/peashooter", "name": "Peashooter",
   "author": "Blue Mike",
   "description": "its peashooter",
